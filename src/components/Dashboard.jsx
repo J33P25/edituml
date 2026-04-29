@@ -214,8 +214,8 @@ const buildPrompt = (req, srsContext = '') => {
 /* ═══════════════════════════════════════════════════════════════════════════
    API config — Groq (primary) + Gemini (fallback)
 ═══════════════════════════════════════════════════════════════════════════ */
-const GROQ_API_KEY = import.meta.env.VITE_GROQ_API_KEY || '';
-const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || '';
+const GROQ_API_KEY = import.meta.env.VITE_GROQ_API_KEY || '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';
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || 'AIzaSyC-CCPKnSgX3Ejx9-QLnuMEYqhvPXcFL-w';
 
 const GROQ_MODELS = ['llama-3.3-70b-versatile', 'llama-3.1-8b-instant'];
 const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2.0-flash-lite'];
